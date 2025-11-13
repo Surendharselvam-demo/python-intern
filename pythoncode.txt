@@ -1,0 +1,49 @@
+#!usrbinenv python3
+import sys
+
+def add(a, b)
+    return a + b
+
+def subtract(a, b)
+    return a - b
+
+def multiply(a, b)
+    return a  b
+
+def divide(a, b)
+    if b == 0
+        return Error Division by zero
+    return a  b
+
+def calculate(a, operator, b)
+    operations = {
+        '+' add,
+        '-' subtract,
+        '' multiply,
+        '' divide
+    }
+
+    if operator not in operations
+        return Error Invalid operator
+
+    return operations[operator](a, b)
+
+def main()
+    if len(sys.argv) != 4
+        print(Usage calc.py number1 operator number2)
+        print(Example calc.py 4  3)
+        sys.exit(1)
+
+    try
+        a = float(sys.argv[1])
+        operator = sys.argv[2]
+        b = float(sys.argv[3])
+    except ValueError
+        print(Error Invalid number input)
+        sys.exit(1)
+
+    result = calculate(a, operator, b)
+    print(fResult {result})
+
+if __name__ == __main__
+    main()
